@@ -477,12 +477,14 @@ Each blend makes **one week's worth** (about 5 tbsp), enough for:
 
 ## 5. Chicken shawarma with pomegranate glaze
 
+**Makes:** 4 shawarmas
+
 **Lighter:** oil ×½ · garlic dip ×½
 
 **Air fryer:** 200°C · chicken 18–20 min, wraps 3–4 min · shake halfway
 
 ### Chicken
-- 900g (2 lb) boneless chicken thighs, cut into pieces
+- 900g (2 lb) boneless chicken thighs (about 8), cut into pieces, 2 per shawarma
 - Salt, to taste
 - 1 tsp black pepper
 - ½ tsp red chilli powder
@@ -514,7 +516,7 @@ Each blend makes **one week's worth** (about 5 tbsp), enough for:
 - 1 tbsp oil
 
 ### To assemble
-- 6 thin pitta breads
+- 4 large pitta breads or flatbreads (or large wholemeal tortilla wraps)
 - 1 cup tomato, deseeded and diced
 - Chips
 - About 225g garlic dip
@@ -529,7 +531,7 @@ Each blend makes **one week's worth** (about 5 tbsp), enough for:
 7. Serve warm with extra garlic sauce and chips.
 
 ### Healthier
-- **The glaze oil and garlic dip are most of the calories.** Use half the oil in the marinade, glaze and onions, and half the garlic dip. That's about 345 kcal less per portion.
+- **The glaze oil and garlic dip are most of the calories.** Use half the oil in the marinade, glaze and onions, and half the garlic dip. That's about 390 kcal less per shawarma.
 - Brush the glaze on thinly; it only needs to coat.
 - Swap some of the garlic dip for 0% Greek yoghurt with grated garlic and lemon if you want more sauce.
 - Leave out the chips and add extra salad to the pitta.
@@ -542,27 +544,35 @@ Each blend makes **one week's worth** (about 5 tbsp), enough for:
 
 ### Rolling
 - Warm each pitta for 30 seconds in the air fryer at 180°C first. Cold bread cracks when rolled.
+- Large wholemeal tortillas work just as well and roll more easily than pitta; warm them for 20–30 seconds and roll the same way. They add fibre for about the same calories.
 - Spread the garlic sauce over the whole pitta, right to the edges, so it glues the wrap shut.
-- Lay the filling in a line across the lower third, leaving about 3cm clear at each side. Don't overfill: a small handful of chicken is plenty.
+- Lay the filling in a line across the lower third, leaving about 3cm clear at each side. At 4 per 900g each wrap is generous, so use large pittas and keep the filling in a tight line; if it won't close, put the extra chicken on the side.
 - Keep wet fillings like tomato in the middle, away from the edges.
 - Fold the bottom edge up and tuck it tightly under the filling, fold in one side to close the end, then roll away from you, keeping it tight.
 - Put it in the air fryer seam-side down so the seam seals as it crisps.
 - Wrap the bottom half in foil or baking paper to hold it while you eat.
 
 ### Storage
-- **Fridge:** cool, then refrigerate within 2 hours at 5°C or below in an airtight box. Eat within 3–4 days (UK guidance is 2 days, so freeze anything for later in the week if you'd rather be safe).
-- **Freezer:** freeze cooked chicken in single portions for up to 3 months. Thaw overnight in the fridge and eat within 24 hours; don't refreeze.
-- **Reheat:** air fry at 180°C for 4–5 minutes until piping hot, with a splash of water or a little extra oil if it looks dry. Reheat only once.
-- **Freeze it raw:** bag the raw chicken in its marinade, flatten and freeze. It finishes marinating as it thaws overnight in the fridge; then just air fry.
-- Keep the glaze in a jar in the fridge for up to a week; brush it on after reheating so it doesn't burn.
-- Sumac onions are best the same day and keep up to 2 days in the fridge.
-- **Don't store assembled wraps:** the bread goes soggy. Pack the chicken, onions and salad separately and roll on the day.
+- **Don't store assembled wraps:** the pitta goes soggy. Keep the parts in separate containers and roll on the day:
+- **1. Cooked chicken (fridge or freezer):** cool, then refrigerate within 2 hours at 5°C or below in an airtight box, one portion per box if you can. Eat within 2 days (up to 3–4 days at most; freeze anything for later in the week to be safe), or freeze in single portions, flattened in a bag, for up to 3 months.
+- **2. Shawarma glaze (fridge):** in a jar for up to 1 week. Stir before using; brush it on after reheating so it doesn't burn.
+- **3. Garlic dip (fridge):** in its own tub, within the date on the pack once opened (usually 3–5 days). Don't freeze it.
+- **4. Sumac onions (fridge):** best the same day; up to 2 days in a sealed tub.
+- **5. Pitta (cupboard or freezer):** in their bag, or frozen and warmed from frozen for 1–2 minutes at 180°C.
+- **6. Tomatoes and chips:** dice the tomato and cook the chips on the day.
+- **Weekly plan:** keep 2 days' chicken in the fridge and freeze the rest in portions. Each night, move one portion from the freezer to the fridge.
+- **Reheat the chicken (air fryer):** spread one portion in the basket, sprinkle with a little water or drizzle a few drops of oil, and heat at 180°C for 4–5 minutes from the fridge or 7–9 minutes from frozen (no need to thaw), shaking halfway, until steaming hot in the middle. Reheat only once.
+- **Reheat the chicken (microwave):** put one portion on a plate, sprinkle with a little water and cover loosely. Heat on high for 1½–2 minutes from the fridge, stirring halfway, or defrost for 3–4 minutes then high for 1½–2 minutes from frozen. Leave for 1 minute and check it's steaming hot in the middle. For charred edges, finish with 2 minutes in the air fryer at 200°C. Times are for an 800W microwave: a little less at 1000W, a little more at 700W.
+- **On the day:** reheat the chicken, warm the pitta for 30 seconds, then roll with garlic dip, chicken, chips, sumac onions and tomato. Brush with glaze and air fry seam-side down at 200°C for 3–4 minutes.
+- **Freeze it raw instead:** bag the raw chicken in its marinade, flatten and freeze. It finishes marinating as it thaws overnight in the fridge; then air fry as in step 4.
 
 ---
 
 ## 6. Chicken shawarma wrap
 
-**Lighter:** ghee ×½ · mayonnaise → light mayo · soured cream → 0% fat Greek yoghurt
+**Makes:** 4 shawarmas
+
+**Lighter:** ghee ×½ · mayonnaise → light mayo
 
 **Air fryer:** 200°C · sliced breast 12–15 min, thighs 15–18 min · shake halfway
 
@@ -591,8 +601,8 @@ Each blend makes **one week's worth** (about 5 tbsp), enough for:
 
 ### Garlic sauce
 - ⅓ cup mayonnaise
-- ⅓ cup soured cream
-- 3–4 tbsp buttermilk (adjust for thickness)
+- ⅓ cup 0% fat Greek yoghurt
+- 3–4 tbsp buttermilk (adjust for thickness; Greek yoghurt is thick, so you may need the full 4)
 - 2 tbsp ketchup
 - 2 tbsp hot sauce
 - 1 tsp fresh parsley, chopped
@@ -603,7 +613,7 @@ Each blend makes **one week's worth** (about 5 tbsp), enough for:
 - ½ tsp black pepper
 
 ### To assemble
-- 6 tortilla wraps
+- 4 large tortilla wraps
 - ½ cup cucumber, chopped
 - ½ cup tomatoes, chopped
 - Spiced chips
@@ -618,8 +628,8 @@ Each blend makes **one week's worth** (about 5 tbsp), enough for:
 
 ### Healthier
 - **Halve the ghee** tossed through before air frying; the chicken still chars.
-- **Garlic sauce:** use light mayo instead of mayonnaise and 0% Greek yoghurt instead of soured cream.
-- Together that's about 155 kcal less per portion.
+- **Garlic sauce:** it already uses 0% Greek yoghurt; use light mayo instead of mayonnaise too.
+- Together with the ghee, that's about 145 kcal less per shawarma.
 - Leave out the spiced chips and add extra cucumber and tomato.
 - Tap **Lighter** on the nutrition card to see the numbers with these swaps.
 
@@ -636,12 +646,18 @@ Each blend makes **one week's worth** (about 5 tbsp), enough for:
 - Cut in half on a slant and wrap the bottom in foil to hold it together.
 
 ### Storage
-- **Fridge:** cool, then refrigerate within 2 hours at 5°C or below in an airtight box. Eat within 3–4 days (UK guidance is 2 days, so freeze anything for later in the week if you'd rather be safe).
-- **Freezer:** freeze cooked chicken in single portions for up to 3 months. Thaw overnight in the fridge and eat within 24 hours; don't refreeze.
-- **Reheat:** air fry at 180°C for 4–5 minutes until piping hot, with a splash of water or a little extra oil if it looks dry. Reheat only once.
-- **Freeze it raw:** bag the raw chicken in its marinade, flatten and freeze. It finishes marinating as it thaws overnight in the fridge; then just air fry.
-- Keep the garlic sauce in the fridge and use within 3 days; don't freeze it.
-- **Don't store assembled wraps:** the bread goes soggy. Pack the chicken, onions and salad separately and roll on the day.
+- **Don't store assembled wraps:** the tortilla goes soggy. Keep the parts in separate containers and roll on the day:
+- **1. Cooked chicken (fridge or freezer):** cool, then refrigerate within 2 hours at 5°C or below in an airtight box, one portion per box if you can. Eat within 2 days (up to 3–4 days at most; freeze anything for later in the week to be safe), or freeze in single portions, flattened in a bag, for up to 3 months.
+- **2. Garlic sauce (fridge):** in a sealed tub for up to 3 days. Stir before using; don't freeze it.
+- **3. Sumac onions (fridge):** best the same day; up to 2 days in a sealed tub.
+- **4. Tortilla wraps (cupboard or freezer):** in their bag, or frozen with baking paper between them and warmed from frozen for 30–60 seconds at 180°C.
+- **5. Salad (fridge):** gherkins stay in their jar; chop the cucumber and tomato on the day so they don't go watery.
+- **6. Chips:** cook on the day.
+- **Weekly plan:** keep 2 days' chicken in the fridge and freeze the rest in portions. Each night, move one portion from the freezer to the fridge.
+- **Reheat the chicken (air fryer):** spread one portion in the basket, sprinkle with a little water or drizzle a few drops of oil, and heat at 180°C for 4–5 minutes from the fridge or 7–9 minutes from frozen (no need to thaw), shaking halfway, until steaming hot in the middle. Reheat only once.
+- **Reheat the chicken (microwave):** put one portion on a plate, sprinkle with a little water and cover loosely. Heat on high for 1½–2 minutes from the fridge, stirring halfway, or defrost for 3–4 minutes then high for 1½–2 minutes from frozen. Leave for 1 minute and check it's steaming hot in the middle. For charred edges, finish with 2 minutes in the air fryer at 200°C. Times are for an 800W microwave: a little less at 1000W, a little more at 700W.
+- **On the day:** reheat the chicken, warm the tortilla for 30 seconds, then roll with garlic sauce, sumac onions, chicken, salad and chips. For a crisp, sealed wrap, air fry seam-side down at 200°C for 2–3 minutes.
+- **Freeze it raw instead:** bag the raw chicken in its marinade, flatten and freeze. It finishes marinating as it thaws overnight in the fridge; then air fry as in step 4.
 
 ---
 

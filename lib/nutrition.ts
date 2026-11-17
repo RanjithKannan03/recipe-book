@@ -101,7 +101,7 @@ const FOODS: Food[] = [
   { match: /\boil\b|ghee/, per100: OIL, density: 0.92 },
 
   // Flours, coatings and breads
-  { match: /pitta/, per100: [275, 9, 1.2, 55, 2.2, 2, 0.2, 535, 120, 86, 2.6, 0], each: 50 },
+  { match: /pitta/, per100: [275, 9, 1.2, 55, 2.2, 2, 0.2, 535, 120, 86, 2.6, 0], each: (r) => (/large/.test(r) ? 80 : 50) },
   { match: /tortilla/, per100: [310, 8, 7, 52, 3, 3, 3, 700, 120, 140, 3, 0], each: (r) => (/small/.test(r) ? 32 : 62) },
   { match: /lavash/, per100: [275, 9, 1.2, 55, 2.2, 2, 0.2, 535, 120, 86, 2.6, 0], each: 85 },
   { match: /\bbuns?\b/, per100: [265, 9, 4, 47, 2.5, 6, 1, 450, 120, 100, 2.5, 0], each: 60 },
