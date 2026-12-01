@@ -92,6 +92,8 @@ const COUNT_RULES: CountRule[] = [
   { noun: /\blimes?\b/, one: "lime", many: "limes", round: half },
   { noun: /\bbreads?\b/, one: "bread", many: "breads", round: whole },
   { noun: /\bwraps?\b/, one: "wrap", many: "wraps", round: whole },
+  // Rice paper sheets: rounded up so there is enough to wrap all the mince.
+  { noun: /\bsheets?\b/, one: "sheet", many: "sheets", round: (x) => Math.max(1, Math.ceil(x - 0.05)) },
 ];
 
 function formatCount(x: number, rest: string, bread: boolean): { amount: string; text: string; value: number } {

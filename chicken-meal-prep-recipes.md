@@ -19,6 +19,7 @@
 10. [Honey glazed chicken burgers](#10-honey-glazed-chicken-burgers)
 11. [Peri-peri chicken burgers](#11-peri-peri-chicken-burgers)
 12. [Beef burgers](#12-beef-burgers)
+13. [Crispy rice paper chicken nuggets](#13-crispy-rice-paper-chicken-nuggets)
 
 ---
 
@@ -1138,6 +1139,74 @@ Each blend makes **one week's worth** (about 5 tbsp), enough for:
 - **On the day:** reheat the patties, toast the bun for 1–2 minutes, then add sauce, lettuce, the cheesy patty, tomato and onion.
 - **Burger sauce:** sealed tub in the fridge for up to 3 days; don't freeze it.
 - **Buns:** in their bag at room temperature, or frozen and toasted from frozen for 2–3 minutes.
+
+---
+
+## 13. Crispy rice paper chicken nuggets
+*Seasoned chicken mince rolled in rice paper, snipped into nuggets and air fried until golden and crackly. About 315 calories and 30g protein per serving of 7–8 nuggets with sweet chilli sauce.*
+
+**Makes:** 4 servings
+
+**Lighter:** grated cheddar ×½ · sweet chilli sauce ×½
+
+**Air fryer:** 200°C · 12–14 min · flip and spray with oil halfway
+
+### Nuggets
+- 500g chicken mince (about 30 nuggets)
+- 1 egg
+- 40g grated cheddar (or mozzarella)
+- 1 tsp garlic powder
+- 1 tsp smoked paprika
+- 1 tsp dried dill
+- ½ tsp bicarbonate of soda
+- 1 tsp salt
+- 1 tsp black pepper
+- 6 rice paper sheets
+- Cooking oil spray
+
+### To serve
+- 4 tbsp sweet chilli sauce, to dip
+
+### Method
+1. **Mix the filling:** in a bowl, mix the mince, {1} egg, {40g} cheese, {½ tsp} bicarbonate of soda, {1 tsp} garlic powder, {1 tsp} smoked paprika, {1 tsp} dried dill, {1 tsp} salt and {1 tsp} black pepper until well combined. Set aside.
+2. **Soften the rice paper:** dip one sheet in warm water for 4–5 seconds, then lay it flat on a wooden board. It keeps softening as you work, so don't over-soak it.
+3. **Roll:** spoon about an 85g line of the mixture along the bottom edge, fold the sides in and roll up tightly into a log. Repeat with the rest of the sheets.
+4. **Snip into nuggets:** lightly oil a pair of kitchen scissors and snip each log into about 5 pieces. Spray the cut nuggets with oil.
+5. **Air fry:** grease the basket, arrange the nuggets with space between them so they don't stick together, and spray the tops generously with oil. Air fry at 200°C for 12–14 minutes, flipping and spraying halfway, until golden, crisp and 75°C in the middle. Cook in batches if needed.
+6. **Serve** hot with sweet chilli sauce to dip.
+
+### Kit
+- A mixing bowl and a wide shallow dish of warm water for the rice paper.
+- A wooden board to roll on (rice paper sticks to plates and worktops).
+- Kitchen scissors, lightly oiled, and tongs to flip the nuggets.
+- Meat thermometer (optional), to check 75°C.
+
+### Swaps
+- **No rice paper?** You don't need it; it only adds the crackly shell. Whichever swap you use, cook until 75°C in the middle.
+- **Spring roll or filo pastry:** the closest crunch. Roll and snip the same way, skipping the water dip, and brush or spray the pastry with oil. Air fry at 190°C for 12–14 minutes, since pastry browns faster.
+- **Crushed cornflakes:** shape the mixture into about 30 nuggets and press each into about 60g crushed cornflakes (the egg in the mix makes them stick). Spray with oil and air fry at 200°C for 12–14 minutes, turning halfway.
+- **Panko or breadcrumbs:** same as cornflakes, a little less crunchy.
+- **Small flour tortillas:** spread the mince thinly over each tortilla, roll tightly and cut into thick slices. Cook seam-side down so they don't unroll.
+- **No coating:** shape into nuggets or small patties, spray with oil and air fry at 200°C for 10–12 minutes. Softer, like chicken bites.
+
+### Healthier
+- **Halve the cheese** and the sweet chilli sauce: the dip is where most of the sugar comes from.
+- **Use ½ tsp salt:** the cheese and bicarbonate of soda are already salty, and the full teaspoon gives nearly half a day's salt per serving.
+- Dip in 0% fat Greek yoghurt mixed with a little sriracha or garlic instead of sweet chilli.
+- Serve with salad or frozen veg to make a meal of it.
+- Tap **Lighter** on the nutrition card to see the numbers with these swaps.
+
+### Tips
+- **Leave space** between the nuggets: rice paper glues itself to anything it touches while it's wet.
+- Wet hands or an oiled spoon make the mince easier to spread along the sheet.
+- The bicarbonate of soda keeps the filling light and juicy; don't add more or it tastes soapy.
+- Spray generously: dry patches of rice paper stay white and chewy instead of blistering and crisping.
+
+### Storage
+- **Best fresh:** the rice paper is crispest straight from the air fryer.
+- **Raw nuggets:** freeze on a lined tray, not touching, then bag them for up to 3 months. Air fry from frozen at 200°C for 16–18 minutes, flipping and spraying halfway, until 75°C in the middle.
+- **Cooked nuggets:** cool, then fridge in a box lined with kitchen paper within 2 hours and eat within 2 days, or freeze for up to 3 months.
+- **Reheat:** air fry at 180°C for 4–5 minutes from the fridge or 8–10 minutes from frozen, until piping hot. Avoid the microwave; it makes the rice paper chewy. Reheat only once.
 
 ---
 

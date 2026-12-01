@@ -99,13 +99,13 @@ function nameKey(name: string): string {
 }
 
 const AISLES: [string, RegExp][] = [
-  ["Bread & wraps", /pitta|tortilla|lavash|wrap/],
-  ["Baking & dry goods", /baking powder|flour|cornflake|sugar/],
+  ["Bread & wraps", /pitta|tortilla|lavash|wrap|rice paper/],
+  ["Baking & dry goods", /baking powder|bicarbonate|flour|cornflake|sugar/],
   [
     "Spices & dried herbs",
     /powder|granules|paprika|cumin|ground|turmeric|black pepper|white pepper|cayenne|oregano|dill|sumac|chilli flake|dried|thyme|salt|garam|allspice|five spice|cinnamon|nutmeg/,
   ],
-  ["Dairy & eggs", /buttermilk|yoghurt|soured cream|butter|egg|ghee/],
+  ["Dairy & eggs", /buttermilk|yoghurt|soured cream|butter|egg|ghee|cheddar|mozzarella|cheese/],
   [
     "Sauces & condiments",
     /sauce|sriracha|mayonnaise|ketchup|honey|molasses|vinegar|soy|paste|purée|dip|pickle|gherkin/,
